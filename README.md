@@ -84,28 +84,28 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Model Context Protocol servers that expose the API to agents.
 
-- [isn-mcp.yml](https://apis.io/servers/isn/isn-mcp-yml/)
+- [ISN (candidate)](https://apis.io/servers/isn/isn-candidate/)
 
 #### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Isn Authentication](https://apis.io/security/isn/isn-authentication/)
-- [Isn Domain Security](https://apis.io/security/isn/isn-domain-security/)
-- [Isn Trust Center](https://apis.io/security/isn/isn-trust-center/)
-- [Isn Vulnerability Disclosure](https://apis.io/security/isn/isn-vulnerability-disclosure/)
+- [ISN Authentication](https://apis.io/security/isn/isn-authentication/)
+- [ISN Domain Security](https://apis.io/security/isn/isn-domain-security/)
+- [ISN Trust Center](https://apis.io/security/isn/isn-trust-center/)
+- [ISN Vulnerability Disclosure](https://apis.io/security/isn/isn-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Isn Plans Pricing](https://apis.io/plans/isn/isn-plans-pricing/)
+- [ISN Plans Pricing](https://apis.io/plans/isn/isn-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Isn Rate Limits](https://apis.io/rate-limits/isn/isn-rate-limits/)
+- [ISN Rate Limits](https://apis.io/rate-limits/isn/isn-rate-limits/)
 
 ## Where to find this API
 
@@ -123,18 +123,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 29.3** — thin · rubric 0.24.0 · scored 2026-10-20
+**Kin Score 28.9** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 67.9 |
 | Contract quality | 0.0 |
 | Contract governance | 18.2 |
-| Operational transparency | 18.4 |
+| Operational transparency | 16.7 |
 | Developer ergonomics | 28.6 |
-| Access clarity | 50.0 |
+| Access clarity | 48.9 |
 
-**Agent readiness 7.9** — agent-aware
+**Agent readiness 7.7** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -157,6 +157,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 31.6** — Insurance
 
